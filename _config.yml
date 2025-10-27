@@ -1,0 +1,35 @@
+# GitHub Pages 配置文件
+
+# 网站信息
+name: 我的个人主页
+description: 欢迎访问我的个人网站
+
+# 主题设置 (GitHub Pages支持的主题)
+# 可选主题: minima, jekyll-theme-hacker, jekyll-theme-cayman, jekyll-theme-leap-day, etc.
+theme: minima
+
+# 作者信息
+author:
+  name: 向新旭
+  email: xiangxinxu430@gmail.com
+
+# 导航栏链接
+header_pages:
+  - README.md
+
+# 其他配置
+markdown: kramdown
+highlighter: rouge
+gems:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# 网站语言
+lang: zh-CN
+
+# 时间戳格式
+show_excerpts: false
+
+# 评论系统 (可选)
+# disqus:
+#   shortname: your-disqus-shortname
